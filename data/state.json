@@ -43,9 +43,9 @@
       "unlocked_at": "2026-11-26T08:46:05.895320+00:00"
     }
   ],
-  "active_days": 112,
+  "active_days": 113,
   "categories": {
-    "commits": 340,
+    "commits": 343,
     "issues": 0,
     "pull_requests": 14,
     "restricted": 33,
@@ -436,15 +436,16 @@
     "2026-11-22": 2,
     "2026-11-23": 0,
     "2026-11-24": 4,
-    "2026-11-25": 10,
+    "2026-11-25": 11,
     "2026-11-26": 6,
     "2026-11-27": 2,
-    "2026-11-28": 0
+    "2026-11-28": 0,
+    "2026-11-29": 2
   },
-  "current_streak": 4,
-  "last_sync": "2026-11-28T08:18:12.194376+00:00",
+  "current_streak": 1,
+  "last_sync": "2026-11-29T07:51:20.640006+00:00",
   "level": 8,
-  "lifetime_xp": 5425,
+  "lifetime_xp": 5455,
   "longest_streak": 14,
   "processed_days": {
     "2025-11-07": 1,
@@ -556,9 +557,10 @@
     "2026-11-20": 2,
     "2026-11-22": 2,
     "2026-11-24": 4,
-    "2026-11-25": 10,
+    "2026-11-25": 11,
     "2026-11-26": 6,
-    "2026-11-27": 2
+    "2026-11-27": 2,
+    "2026-11-29": 2
   },
   "projects": [],
   "recent_milestones": [
@@ -575,7 +577,7 @@
     "streak:3:2026-11-26",
     "Merge Current"
   ],
-  "total_contributions": 410,
+  "total_contributions": 413,
   "unlocked_buildings": [
     "dev-lab",
     "developer-house",
@@ -589,7 +591,7 @@
   ],
   "username": "pinsara23",
   "version": 1,
-  "xp": 5425,
+  "xp": 5455,
   "xp_history": [
     {
       "date": "2026-11-07",
@@ -740,6 +742,11 @@
       "date": "2026-11-27",
       "reason": "contributions",
       "xp": 20
+    },
+    {
+      "date": "2026-11-29",
+      "reason": "contributions",
+      "xp": 30
     }
   ]
 }
