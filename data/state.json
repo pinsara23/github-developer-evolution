@@ -43,12 +43,12 @@
       "unlocked_at": "2026-11-26T08:46:05.895320+00:00"
     }
   ],
-  "active_days": 118,
+  "active_days": 120,
   "categories": {
-    "commits": 364,
+    "commits": 372,
     "issues": 0,
     "pull_requests": 15,
-    "restricted": 33,
+    "restricted": 55,
     "reviews": 0
   },
   "city_level": 8,
@@ -450,12 +450,13 @@
     "2026-12-06": 0,
     "2026-12-07": 8,
     "2026-12-08": 1,
-    "2026-12-09": 0
+    "2026-12-09": 6,
+    "2026-12-10": 24
   },
-  "current_streak": 2,
-  "last_sync": "2026-12-09T11:53:16.763804+00:00",
+  "current_streak": 4,
+  "last_sync": "2026-12-10T14:46:08.480856+00:00",
   "level": 8,
-  "lifetime_xp": 5755,
+  "lifetime_xp": 6055,
   "longest_streak": 14,
   "processed_days": {
     "2025-11-07": 1,
@@ -575,7 +576,9 @@
     "2026-12-01": 5,
     "2026-12-03": 6,
     "2026-12-07": 8,
-    "2026-12-08": 1
+    "2026-12-08": 1,
+    "2026-12-09": 6,
+    "2026-12-10": 24
   },
   "projects": [],
   "recent_milestones": [
@@ -592,7 +595,7 @@
     "streak:3:2026-12-01",
     "streak:3:2026-12-02"
   ],
-  "total_contributions": 434,
+  "total_contributions": 464,
   "unlocked_buildings": [
     "dev-lab",
     "developer-house",
@@ -606,7 +609,7 @@
   ],
   "username": "pinsara23",
   "version": 1,
-  "xp": 5755,
+  "xp": 6055,
   "xp_history": [
     {
       "date": "2026-11-07",
@@ -787,6 +790,11 @@
       "date": "2026-12-08",
       "reason": "contributions",
       "xp": 30
+    },
+    {
+      "date": "2026-12-10",
+      "reason": "contributions",
+      "xp": 300
     }
   ]
 }
