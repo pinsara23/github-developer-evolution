@@ -41,17 +41,23 @@
       "id": "prs-10",
       "name": "Merge Current",
       "unlocked_at": "2026-11-26T08:46:05.895320+00:00"
+    },
+    {
+      "icon": 5,
+      "id": "contributions-500",
+      "name": "Five Hundred Strong",
+      "unlocked_at": "2026-12-11T15:36:46.005184+00:00"
     }
   ],
-  "active_days": 120,
+  "active_days": 121,
   "categories": {
-    "commits": 372,
+    "commits": 426,
     "issues": 0,
-    "pull_requests": 15,
-    "restricted": 55,
+    "pull_requests": 27,
+    "restricted": 33,
     "reviews": 0
   },
-  "city_level": 8,
+  "city_level": 9,
   "contribution_days": {
     "2025-11-07": 1,
     "2025-11-08": 0,
@@ -451,12 +457,13 @@
     "2026-12-07": 8,
     "2026-12-08": 1,
     "2026-12-09": 6,
-    "2026-12-10": 24
+    "2026-12-10": 24,
+    "2026-12-11": 45
   },
-  "current_streak": 4,
-  "last_sync": "2026-12-10T14:46:08.480856+00:00",
-  "level": 8,
-  "lifetime_xp": 6055,
+  "current_streak": 5,
+  "last_sync": "2026-12-11T15:36:46.014139+00:00",
+  "level": 9,
+  "lifetime_xp": 7255,
   "longest_streak": 14,
   "processed_days": {
     "2025-11-07": 1,
@@ -578,12 +585,11 @@
     "2026-12-07": 8,
     "2026-12-08": 1,
     "2026-12-09": 6,
-    "2026-12-10": 24
+    "2026-12-10": 24,
+    "2026-12-11": 45
   },
   "projects": [],
   "recent_milestones": [
-    "Pull Request Pilot",
-    "Rising Developer",
     "Level up: 6 -> 7",
     "streak:3:2026-11-09",
     "Spark",
@@ -593,9 +599,11 @@
     "streak:3:2026-11-26",
     "Merge Current",
     "streak:3:2026-12-01",
-    "streak:3:2026-12-02"
+    "streak:3:2026-12-02",
+    "Level up: 8 -> 9",
+    "Five Hundred Strong"
   ],
-  "total_contributions": 464,
+  "total_contributions": 509,
   "unlocked_buildings": [
     "dev-lab",
     "developer-house",
@@ -609,7 +617,7 @@
   ],
   "username": "pinsara23",
   "version": 1,
-  "xp": 6055,
+  "xp": 7255,
   "xp_history": [
     {
       "date": "2026-11-07",
@@ -795,6 +803,16 @@
       "date": "2026-12-10",
       "reason": "contributions",
       "xp": 300
+    },
+    {
+      "date": "2026-12-11",
+      "reason": "contributions",
+      "xp": 450
+    },
+    {
+      "date": "2026-12-11T15:36:46.005184+00:00",
+      "reason": "achievement:contributions-500",
+      "xp": 750
     }
   ]
 }
